@@ -9,7 +9,8 @@ This is a static HTML page showcasing a sci-fi book collection. It works fully o
 ├── index.html              # Main page
 ├── css/styles.css          # Styling
 ├── js/app.js               # Client-side logic (filtering, modals)
-├── data/books.json         # Book metadata (THE source of truth)
+├── data/books.json         # Book metadata (id, title, author, year, format, isbn, language, coverLocal)
+├── summaries/{id}.md       # Book summaries as markdown files (easy to edit!)
 ├── images/covers/{id}.jpg  # Cover images (named by book ID)
 ├── input.json              # Original source data (reference only)
 └── scripts/                # Utility scripts (not part of site)
@@ -30,9 +31,7 @@ Add a new entry to the `books` array:
   "format": "Paperback",
   "isbn": "9781234567890",
   "language": "en",
-  "coverLocal": "images/covers/55.jpg",
-  "summary": "A compelling summary of the book...",
-  "summarySource": "manual"
+  "coverLocal": "images/covers/55.jpg"
 }
 ```
 
@@ -45,8 +44,6 @@ Add a new entry to the `books` array:
 - `isbn`: ISBN-13 preferred (used for cover lookups)
 - `language`: "en" or "de"
 - `coverLocal`: Path to local cover image
-- `summary`: Book description (aim for 50-200 words)
-- `summarySource`: Where summary came from ("OpenLibrary", "Wikipedia", "manual", etc.)
 
 ### 2. Add Cover Image
 
@@ -77,9 +74,18 @@ Save cover as `images/covers/{id}.jpg`
 - Resolution should be ~300x500 or better
 - MD5 hash `c96309220b9cbd205c36d879d09a3647` = Google Books placeholder (reject it)
 
-### 3. Finding Summaries
+### 3. Add Summary
 
-**Sources (in order of preference):**
+Create `summaries/{id}.md` with:
+
+```markdown
+# Book Title
+
+Summary text goes here. Aim for 50-200 words describing the book's
+plot, themes, and significance. This file is easy to edit manually.
+```
+
+**Finding summaries:**
 
 1. **OpenLibrary Works API**:
    ```
@@ -95,6 +101,16 @@ Save cover as `images/covers/{id}.jpg`
    Use `de.wikipedia.org` for German books, `en.wikipedia.org` for English.
 
 3. **Manual**: Write a summary based on publisher descriptions or reviews.
+
+## Editing Summaries
+
+Summaries are stored as individual markdown files in `summaries/`. To edit:
+
+1. Open `summaries/{id}.md`
+2. Edit the text (keep the `# Title` header)
+3. Save - changes appear immediately on page refresh
+
+This makes it easy to improve summaries without touching JSON.
 
 ## Common Issues
 
