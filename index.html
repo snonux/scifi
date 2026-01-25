@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A showcase of science fiction books featuring works by Alastair Reynolds, Andreas Brandhorst, Arthur C. Clarke, and more.">
+  <title>Sci-Fi Books Showcase</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Preconnect to OpenLibrary for faster cover loading -->
+  <link rel="preconnect" href="https://covers.openlibrary.org">
+  <link rel="preconnect" href="https://openlibrary.org">
+</head>
+<body>
+  <header class="header">
+    <h1>Sci-Fi Books Showcase</h1>
+    <p>A curated collection of science fiction novels</p>
+  </header>
+
+  <nav class="filters" aria-label="Book filters">
+    <div class="filter-group">
+      <label for="author-filter">Author:</label>
+      <select id="author-filter">
+        <option value="all">All Authors</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label for="format-filter">Format:</label>
+      <select id="format-filter">
+        <option value="all">All Formats</option>
+        <option value="paperback">Paperback</option>
+        <option value="ebook">eBook</option>
+        <option value="audiobook">Audiobook</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label for="search-input">Search:</label>
+      <input type="search" id="search-input" placeholder="Title or author..." aria-label="Search books">
+    </div>
+  </nav>
+
+  <main class="container">
+    <p class="book-count" id="book-count" aria-live="polite">Loading books...</p>
+
+    <div class="books-grid" id="books-grid" role="list">
+      <div class="loading-message">
+        <div class="spinner"></div>
+        <p>Loading books...</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal for book details -->
+  <div class="modal-overlay" id="book-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content" id="modal-content">
+      <!-- Modal content populated by JavaScript -->
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Works fully offline - all data stored locally</p>
+    <p>Data sourced from <a href="https://foo.zone/about/novels.html" target="_blank" rel="noopener">foo.zone</a></p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
