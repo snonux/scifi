@@ -435,6 +435,11 @@ body {
 .modal-summary p {
   color: var(--text-primary);
   line-height: 1.7;
+  margin-bottom: 1.5em;
+}
+
+.modal-summary p:last-of-type {
+  margin-bottom: 0;
 }
 
 .modal-summary .loading {
