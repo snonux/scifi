@@ -108,9 +108,20 @@ Summaries are stored as individual markdown files in `summaries/`. To edit:
 
 1. Open `summaries/{id}.md`
 2. Edit the text (keep the `# Title` header)
-3. Save - changes appear immediately on page refresh
+3. Run `node build.js` to embed summaries into books.json
+4. Refresh the page
 
-This makes it easy to improve summaries without touching JSON.
+This makes it easy to edit summaries in markdown without touching JSON directly.
+
+## Building the Site
+
+After editing any summary markdown files, run:
+
+```bash
+node build.js
+```
+
+This embeds all summaries from `summaries/*.md` into `data/books.json`, allowing the site to work offline without a server.
 
 ## Common Issues
 

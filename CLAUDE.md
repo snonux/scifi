@@ -11,8 +11,8 @@ This is a static sci-fi book showcase website. All assets (covers, summaries) ar
 
 ## Key Points
 
-- Summaries are markdown files - edit directly, no JSON manipulation needed
+- Summaries are markdown files in `summaries/` - edit directly, then run `node build.js`
 - Always search by title+author first when looking for covers (not just ISBN)
 - German books (Brandhorst, Reimer) often need alternative ISBN lookups
 - Verify covers are real images (>10KB, JPEG format, not placeholders)
-- Test changes with `python -m http.server 8000`
+- After any changes, run `node build.js` to regenerate the site
