@@ -9,10 +9,10 @@ build:
 
 # Start webserver and open in Firefox
 open:
-    python -m http.server 9000 &
+    node serve.js 9000 &
     sleep 1
     firefox http://localhost:9000
 
 # Stop the webserver
 stop:
-    pkill -f "http.server 9000" || true
+    pkill -f "node serve.js" || true
