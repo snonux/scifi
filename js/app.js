@@ -237,7 +237,7 @@ function openModal(bookId) {
         `}
       </div>
       <div class="modal-details">
-        <h2>${escapeHtml(book.title)}</h2>
+        <h2 id="modal-title">${escapeHtml(book.title)}</h2>
         <p class="author">${escapeHtml(book.author)}</p>
         <div class="modal-meta">
           <div class="meta-item">
