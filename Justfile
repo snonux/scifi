@@ -18,3 +18,7 @@ open:
 # Stop the webserver
 stop:
     -pkill -f "serve.js" 2>/dev/null
+
+# Deploy dist directory to remote server
+dist:
+    rsync -avz --delete dist/ f0:/data/nfs/k3svolumes/apache/scifi/
