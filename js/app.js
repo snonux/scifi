@@ -51,7 +51,7 @@ async function loadBooks() {
     const response = await fetch('data/books.json');
     if (!response.ok) throw new Error('Failed to load books');
     const data = await response.json();
-    state.books = data.books;
+    state.books = sortBooksByYear(data.books);
     state.filteredBooks = [...state.books];
     populateAuthorFilter();
   } catch (error) {
@@ -62,6 +62,17 @@ async function loadBooks() {
       </div>
     `;
   }
+}
+
+function sortBooksByYear(books) {
+  return [...books].sort((a, b) => {
+    if (a.year !== b.year) return a.year - b.year;
+
+    const authorCompare = a.author.localeCompare(b.author);
+    if (authorCompare !== 0) return authorCompare;
+
+    return a.title.localeCompare(b.title);
+  });
 }
 
 // Populate author filter dropdown with unique authors
