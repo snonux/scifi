@@ -56,6 +56,17 @@
       "summary": "This volume contains two novellas set in the Revelation Space universe, each exploring different aspects of this richly imagined future.\n\n'Diamond Dogs' follows Richard Swift, who is recruited by his old acquaintance Roland Childe for an expedition to the Blood Spire—an alien structure on a remote world that poses mathematical puzzles to those who enter. The Spire rewards correct answers with progress to the next level but punishes failure with horrific physical mutilation. Despite knowing the dangers, a team of explorers enters the Spire, driven by obsession with solving its mysteries. As they progress deeper, the puzzles become more complex and the punishments more severe, forcing team members to undergo extreme body modifications just to survive and continue.\n\nThe expedition becomes a meditation on obsession and the price of knowledge. Team members die or are maimed, yet the survivors press on, their humanity literally stripped away as they modify themselves to meet the Spire's escalating demands. Childe's obsession drives them forward even as it becomes clear that the Spire may have no ultimate purpose, no grand revelation waiting at the top—only an endless series of tests designed by minds utterly alien to human understanding. Swift must decide how much of himself he's willing to sacrifice for answers that may not exist.\n\n'Turquoise Days' shifts to the ocean world of Turquoise, home to the Pattern Jugglers—vast alien organisms that live in the planet's seas and can absorb, store, and transfer the neural patterns of those who swim with them. Naqi Okpik is a scientist studying the Jugglers when an Ultranaut ship arrives bearing a passenger with a connection to Naqi's past. The visitor's presence coincides with disturbing changes in the Jugglers' behavior, and Naqi discovers that the aliens may be carrying memories of an extinct civilization—memories that could attract the attention of the Inhibitors.\n\nAs political tensions rise between the native Turquoisians and the visiting Ultranauts, Naqi must navigate personal betrayals and larger threats. The novella explores the Pattern Jugglers in greater depth than the main novels, examining what it means to merge consciousness with an alien entity and whether the memories preserved in the Jugglers truly constitute survival. The story builds to a confrontation that forces Naqi to make an impossible choice between preserving the Jugglers' precious cargo and protecting her world from extinction."
     },
     {
+      "id": 55,
+      "title": "Galactic North",
+      "author": "Alastair Reynolds",
+      "year": 2006,
+      "format": "Paperback",
+      "isbn": "9780575079847",
+      "language": "en",
+      "coverLocal": "images/covers/55.jpg",
+      "summary": "Galactic North is Alastair Reynolds' first major Revelation Space collection, gathering stories and novellas that range across centuries of the setting's history. Rather than follow a single protagonist, it shows the universe from multiple angles: the political struggles of the Demarchists and Conjoiners, the strange culture of the Ultras, and the expanding frontier of human settlement beyond the Solar System.\n\nSeveral stories fill in events only hinted at in the novels, showing how neural augmentation, relativistic travel, and factional rivalry reshape human society long before the Inhibitors become an open threat. Others push far into the future, where explorers and soldiers are already living among the ruins of extinct alien civilizations and learning how vulnerable humanity may be in a galaxy full of dead empires.\n\nThe title novella, set deep in the future of the Revelation Space timeline, brings the Inhibitor conflict into sharp focus and gives the collection a grim endpoint. Read together, the stories make Galactic North feel less like a side volume and more like a map of Reynolds' universe: hard science fiction, gothic atmosphere, and cosmic dread compressed into shorter, sharper forms."
+    },
+    {
       "id": 6,
       "title": "Inhibitor Phase",
       "author": "Alastair Reynolds",
@@ -70,12 +81,34 @@
       "id": 7,
       "title": "Blue Remembered Earth",
       "author": "Alastair Reynolds",
-      "year": 2016,
+      "year": 2012,
       "format": "eBook",
       "isbn": "9780575088283",
       "language": "en",
       "coverLocal": "images/covers/7.jpg",
       "summary": "The year is 2161, and Earth has transformed. Africa has risen to become the world's dominant superpower, climate change has been largely mitigated through massive geoengineering projects, and humanity has expanded throughout the solar system. The Surveilled World ensures peace through ubiquitous monitoring—violent impulses are detected and suppressed before they can be acted upon, making murder and war virtually impossible. Into this utopia lives Geoffrey Akinya, a scientist who studies elephants in the Amboseli basin, deliberately removed from his family's business empire.\n\nWhen Geoffrey's grandmother Eunice dies, she leaves behind a cryptic puzzle. Eunice was a legendary space pioneer, one of the first humans to explore the outer solar system, but her later years were spent in seclusion on the family's lunar estate. Her will directs Geoffrey and his sister Sunday to follow a trail of clues she's left scattered across the solar system. Geoffrey wants nothing to do with the family legacy, but his cousins Hector and Lucas—who control the Akinya business interests—pressure him into investigating, fearing Eunice may have hidden something that could damage the family.\n\nThe investigation takes Geoffrey from Earth to the Moon to Mars, following Eunice's footsteps through her storied past. Sunday, an artist living in the anarchic communities of the Moon's far side, joins the search through virtual reality links. The siblings uncover evidence that Eunice discovered something profound during her deep space explorations—something she kept secret even from her family. Their search is complicated by corporate rivals, family politics, and the surveillance systems that make keeping secrets nearly impossible in the Surveilled World.\n\nAs the mystery deepens, Geoffrey and Sunday learn uncomfortable truths about their grandmother and their family's history. Eunice was not the heroic figure of public legend; she was complicated, driven, and willing to make morally questionable choices in pursuit of her goals. The artifact she discovered in deep space—and the lengths she went to keep it hidden—raises questions about humanity's readiness to encounter what lies beyond the solar system.\n\nBlue Remembered Earth is the first book in the Poseidon's Children trilogy, establishing a hopeful near-future very different from the gothic darkness of Revelation Space. Reynolds explores African futurism, the ethics of surveillance, and the bonds of family across generations. The novel ends with revelations that set up larger questions about humanity's place in the cosmos—questions that will be explored in the subsequent volumes as the Akinya family's story spans centuries."
+    },
+    {
+      "id": 56,
+      "title": "On the Steel Breeze",
+      "author": "Alastair Reynolds",
+      "year": 2013,
+      "format": "eBook",
+      "isbn": "9780575090484",
+      "language": "en",
+      "coverLocal": "images/covers/56.jpg",
+      "summary": "On the Steel Breeze expands the world of Blue Remembered Earth from a family mystery into a full interstellar diaspora. Humanity is beginning to leave the Solar System aboard immense holoships, self-contained traveling worlds aimed at the distant planet Crucible. At the center of the novel are three different incarnations of Chiku Akinya, each carrying a different part of her family's legacy into radically different futures.\n\nOne Chiku remains close to Earth, another follows the trail of Eunice Akinya's final discoveries, and a third joins the settlers committed to the long journey outward. Their stories reveal how even a seemingly optimistic civilization carries old ambitions, rivalries, and deceptions with it. The migration to Crucible promises a new beginning, but the ships themselves hold secrets, and the destination may not be the simple refuge it appears to be.\n\nReynolds uses the split perspectives to explore continuity, identity, and the risks of copying old human habits into new worlds. The novel keeps the trilogy's hopeful tone, but it widens the scale dramatically: this is no longer just a question of what Eunice found, but of what kind of species humanity will become once it commits itself to the stars."
+    },
+    {
+      "id": 57,
+      "title": "Poseidon's Wake",
+      "author": "Alastair Reynolds",
+      "year": 2015,
+      "format": "eBook",
+      "isbn": "9780575090521",
+      "language": "en",
+      "coverLocal": "images/covers/57.jpg",
+      "summary": "Poseidon's Wake brings the Poseidon's Children trilogy to its far-future conclusion. Human civilization now stretches across the Solar System and onto extrasolar colonies, but expansion has stalled under the watch of alien powers and the political compromises that followed humanity's first great wave into space. Then an impossible signal arrives from empty, unexplored space with a single instruction: send Ndege Akinya.\n\nThe message pulls disgraced scientist Ndege Akinya and several other factions into the same crisis. Some see the signal as a scientific breakthrough, some as a political threat, and others as a chance to break the limits that have held human expansion in check. Preparing the expedition means dealing with sabotage, competing ideologies, and the unresolved legacy of Eunice Akinya's discoveries.\n\nWhere Blue Remembered Earth begins with a family inheritance, Poseidon's Wake ends with a civilization-scale reckoning. Reynolds ties the Akinya story to questions of faster-than-light travel, first contact, and whether humanity is capable of growing beyond its own divisions. The result is a finale about discovery, ambition, and the cost of becoming a truly interstellar species."
     },
     {
       "id": 8,
