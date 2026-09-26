@@ -4,7 +4,7 @@ This is a static HTML page showcasing a sci-fi book collection. It works fully o
 
 ## Quick Reference
 
-- **Book data**: `data/books.json` (54 books)
+- **Book data**: `data/books.json` (60 books)
 - **Summaries**: `summaries/{id}.md` (one file per book, easy to edit)
 - **Covers**: `images/covers/{id}.jpg`
 - **Build command**: `node build.js`
@@ -38,7 +38,7 @@ Add a new entry to the `books` array:
 
 ```json
 {
-  "id": 55,
+  "id": 61,
   "title": "Book Title",
   "author": "Author Name",
   "year": 2024,

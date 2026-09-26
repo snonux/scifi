@@ -44,7 +44,7 @@ just open
 1. Add entry to `data/books.json`:
    ```json
    {
-     "id": 55,
+     "id": 61,
      "title": "Book Title",
      "author": "Author Name",
      "year": 2024,
